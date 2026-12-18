@@ -12,7 +12,7 @@ class TheaterService {
     init {
         for (row in 'A'..'O') {
             for (num in 1..36) {
-                hiddenSeats.add(Seat(row, num, getPrice(row, num), getDescription(row, num)))
+                hiddenSeats.add(Seat( row, num, getPrice(row, num), getDescription(row, num)))
             }
         }
     }

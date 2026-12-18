@@ -1,14 +1,21 @@
 package se.yrgo.theater.domain
 
+import jakarta.persistence.Column
+import jakarta.persistence.Entity
+import jakarta.persistence.GeneratedValue
+import jakarta.persistence.Id
 import java.math.BigDecimal
 
-class Seat(val row : Char, val num : Int, val price : BigDecimal, val desc : String ) {
-
-    data class Seat(val row: Char, val num: Int, val price: BigDecimal, val description: String) {
-        override fun toString(): String = "Seat $row-$num $$price ($description)"
-    }
+@Entity
+class Seat(
+    @Column(name = "seat_row")  var row : Char,
+    val num : Int,
+    val price : BigDecimal,
+    val description : String,
+    @Id @GeneratedValue var id: Long? = null) {
 
     override fun toString(): String {
-        return "Seat($num $row)"
+        return "Seat $row$num, $$price ($description)"
     }
+
 }

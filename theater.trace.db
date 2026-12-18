@@ -1,0 +1,194 @@
+2026-12-18 13:08:26.936408+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create global temporary table HTE_seat(num integer, price numeric(38,2), rn_ integer not null, [*]row char(1), id bigint, description varchar(255), primary key (rn_)) transactional"; expected "identifier"; SQL statement:
+create global temporary table HTE_seat(num integer, price numeric(38,2), rn_ integer not null, row char(1), id bigint, description varchar(255), primary key (rn_)) transactional [42001-252]
+2026-12-18 13:08:27.123267+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "\000d\000a    create table seat (\000d\000a        id bigint not null,\000d\000a        description varchar(255),\000d\000a        num integer not null,\000d\000a        price numeric(38,2),\000d\000a        [*]row char(1) not null,\000d\000a        primary key (id)\000d\000a    )"; expected "identifier"; SQL statement:
+
+    create table seat (
+        id bigint not null,
+        description varchar(255),
+        num integer not null,
+        price numeric(38,2),
+        row char(1) not null,
+        primary key (id)
+    ) [42001-252]
+2026-12-18 13:12:06.640876+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create global temporary table HTE_seat(num integer, price numeric(38,2), rn_ integer not null, [*]row char(1), id bigint, description varchar(255), primary key (rn_)) transactional"; expected "identifier"; SQL statement:
+create global temporary table HTE_seat(num integer, price numeric(38,2), rn_ integer not null, row char(1), id bigint, description varchar(255), primary key (rn_)) transactional [42001-252]
+2026-12-18 13:12:06.807473+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "\000d\000a    create table seat (\000d\000a        id bigint not null,\000d\000a        description varchar(255),\000d\000a        num integer not null,\000d\000a        price numeric(38,2),\000d\000a        [*]row char(1) not null,\000d\000a        primary key (id)\000d\000a    )"; expected "identifier"; SQL statement:
+
+    create table seat (
+        id bigint not null,
+        description varchar(255),
+        num integer not null,
+        price numeric(38,2),
+        row char(1) not null,
+        primary key (id)
+    ) [42001-252]
+2026-12-18 13:13:58.357962+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create global temporary table HTE_seat(num integer, price numeric(38,2), rn_ integer not null, [*]row char(1), id bigint, description varchar(255), primary key (rn_)) transactional"; expected "identifier"; SQL statement:
+create global temporary table HTE_seat(num integer, price numeric(38,2), rn_ integer not null, row char(1), id bigint, description varchar(255), primary key (rn_)) transactional [42001-252]
+2026-12-18 13:13:58.518481+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "\000d\000a    create table seat (\000d\000a        id bigint not null,\000d\000a        description varchar(255),\000d\000a        num integer not null,\000d\000a        price numeric(38,2),\000d\000a        [*]row char(1) not null,\000d\000a        primary key (id)\000d\000a    )"; expected "identifier"; SQL statement:
+
+    create table seat (
+        id bigint not null,
+        description varchar(255),
+        num integer not null,
+        price numeric(38,2),
+        row char(1) not null,
+        primary key (id)
+    ) [42001-252]
+2026-12-18 13:18:01.058984+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create global temporary table HTE_seat(num integer, price numeric(38,2), rn_ integer not null, [*]row char(1), id bigint, description varchar(255), primary key (rn_)) transactional"; expected "identifier"; SQL statement:
+create global temporary table HTE_seat(num integer, price numeric(38,2), rn_ integer not null, row char(1), id bigint, description varchar(255), primary key (rn_)) transactional [42001-252]
+2026-12-18 13:18:01.217403+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "\000d\000a    create table seat (\000d\000a        id bigint not null,\000d\000a        description varchar(255),\000d\000a        num integer not null,\000d\000a        price numeric(38,2),\000d\000a        [*]row char(1) not null,\000d\000a        primary key (id)\000d\000a    )"; expected "identifier"; SQL statement:
+
+    create table seat (
+        id bigint not null,
+        description varchar(255),
+        num integer not null,
+        price numeric(38,2),
+        row char(1) not null,
+        primary key (id)
+    ) [42001-252]
+2026-12-18 13:21:32.305164+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create global temporary table HTE_seat(num integer, price numeric(38,2), rn_ integer not null, [*]row char(1), id bigint, description varchar(255), primary key (rn_)) transactional"; expected "identifier"; SQL statement:
+create global temporary table HTE_seat(num integer, price numeric(38,2), rn_ integer not null, row char(1), id bigint, description varchar(255), primary key (rn_)) transactional [42001-252]
+2026-12-18 13:21:32.470838+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "\000d\000a    create table seat (\000d\000a        id bigint not null,\000d\000a        description varchar(255),\000d\000a        num integer not null,\000d\000a        price numeric(38,2),\000d\000a        [*]row char(1) not null,\000d\000a        primary key (id)\000d\000a    )"; expected "identifier"; SQL statement:
+
+    create table seat (
+        id bigint not null,
+        description varchar(255),
+        num integer not null,
+        price numeric(38,2),
+        row char(1) not null,
+        primary key (id)
+    ) [42001-252]
+2026-12-18 13:30:49.585258+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create global temporary table HTE_seat(num integer, price numeric(38,2), rn_ integer not null, [*]row char(1), id bigint, description varchar(255), primary key (rn_)) transactional"; expected "identifier"; SQL statement:
+create global temporary table HTE_seat(num integer, price numeric(38,2), rn_ integer not null, row char(1), id bigint, description varchar(255), primary key (rn_)) transactional [42001-252]
+2026-12-18 13:30:49.743530+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "\000d\000a    create table seat (\000d\000a        id bigint not null,\000d\000a        description varchar(255),\000d\000a        num integer not null,\000d\000a        price numeric(38,2),\000d\000a        [*]row char(1) not null,\000d\000a        primary key (id)\000d\000a    )"; expected "identifier"; SQL statement:
+
+    create table seat (
+        id bigint not null,
+        description varchar(255),
+        num integer not null,
+        price numeric(38,2),
+        row char(1) not null,
+        primary key (id)
+    ) [42001-252]
+2026-12-18 13:36:46.470157+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create global temporary table HTE_seat(num integer, price numeric(38,2), rn_ integer not null, [*]row char(1), id bigint, description varchar(255), primary key (rn_)) transactional"; expected "identifier"; SQL statement:
+create global temporary table HTE_seat(num integer, price numeric(38,2), rn_ integer not null, row char(1), id bigint, description varchar(255), primary key (rn_)) transactional [42001-252]
+2026-12-18 13:36:46.626166+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "\000d\000a    create table seat (\000d\000a        id bigint not null,\000d\000a        description varchar(255),\000d\000a        num integer not null,\000d\000a        price numeric(38,2),\000d\000a        [*]row char(1) not null,\000d\000a        primary key (id)\000d\000a    )"; expected "identifier"; SQL statement:
+
+    create table seat (
+        id bigint not null,
+        description varchar(255),
+        num integer not null,
+        price numeric(38,2),
+        row char(1) not null,
+        primary key (id)
+    ) [42001-252]
+2026-12-18 13:40:42.112554+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create global temporary table HTE_seat(num integer, price numeric(38,2), rn_ integer not null, [*]row char(1), id bigint, description varchar(255), primary key (rn_)) transactional"; expected "identifier"; SQL statement:
+create global temporary table HTE_seat(num integer, price numeric(38,2), rn_ integer not null, row char(1), id bigint, description varchar(255), primary key (rn_)) transactional [42001-252]
+2026-12-18 13:40:42.277893+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "\000d\000a    create table seat (\000d\000a        id bigint not null,\000d\000a        description varchar(255),\000d\000a        num integer not null,\000d\000a        price numeric(38,2),\000d\000a        [*]row char(1) not null,\000d\000a        primary key (id)\000d\000a    )"; expected "identifier"; SQL statement:
+
+    create table seat (
+        id bigint not null,
+        description varchar(255),
+        num integer not null,
+        price numeric(38,2),
+        row char(1) not null,
+        primary key (id)
+    ) [42001-252]
+2026-12-18 13:48:02.549052+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create global temporary table HTE_seat(num integer, price numeric(38,2), rn_ integer not null, [*]row char(1), id bigint, description varchar(255), primary key (rn_)) transactional"; expected "identifier"; SQL statement:
+create global temporary table HTE_seat(num integer, price numeric(38,2), rn_ integer not null, row char(1), id bigint, description varchar(255), primary key (rn_)) transactional [42001-252]
+2026-12-18 13:48:02.709739+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "\000d\000a    create table seat (\000d\000a        id bigint not null,\000d\000a        description varchar(255),\000d\000a        num integer not null,\000d\000a        price numeric(38,2),\000d\000a        [*]row char(1) not null,\000d\000a        primary key (id)\000d\000a    )"; expected "identifier"; SQL statement:
+
+    create table seat (
+        id bigint not null,
+        description varchar(255),
+        num integer not null,
+        price numeric(38,2),
+        row char(1) not null,
+        primary key (id)
+    ) [42001-252]
+2026-12-18 13:48:07.270399+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "SEAT" not found (this database is empty); SQL statement:
+insert into seat (description,num,price,row,id) values (?,?,?,?,?) [42104-252]
+2026-12-18 13:48:18.718377+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create global temporary table HTE_seat(num integer, price numeric(38,2), rn_ integer not null, [*]row char(1), id bigint, description varchar(255), primary key (rn_)) transactional"; expected "identifier"; SQL statement:
+create global temporary table HTE_seat(num integer, price numeric(38,2), rn_ integer not null, row char(1), id bigint, description varchar(255), primary key (rn_)) transactional [42001-252]
+2026-12-18 13:48:18.872044+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "\000d\000a    create table seat (\000d\000a        id bigint not null,\000d\000a        description varchar(255),\000d\000a        num integer not null,\000d\000a        price numeric(38,2),\000d\000a        [*]row char(1) not null,\000d\000a        primary key (id)\000d\000a    )"; expected "identifier"; SQL statement:
+
+    create table seat (
+        id bigint not null,
+        description varchar(255),
+        num integer not null,
+        price numeric(38,2),
+        row char(1) not null,
+        primary key (id)
+    ) [42001-252]
+2026-12-18 13:48:30.122428+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "SEAT" not found (this database is empty); SQL statement:
+insert into seat (description,num,price,row,id) values (?,?,?,?,?) [42104-252]
+2026-12-18 13:51:02.483882+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create global temporary table HTE_seat(num integer, price numeric(38,2), rn_ integer not null, [*]row char(1), id bigint, description varchar(255), primary key (rn_)) transactional"; expected "identifier"; SQL statement:
+create global temporary table HTE_seat(num integer, price numeric(38,2), rn_ integer not null, row char(1), id bigint, description varchar(255), primary key (rn_)) transactional [42001-252]
+2026-12-18 13:51:02.498226+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "\000d\000a    create table seat (\000d\000a        id bigint not null,\000d\000a        description varchar(255),\000d\000a        num integer not null,\000d\000a        price numeric(38,2),\000d\000a        [*]row char(1) not null,\000d\000a        primary key (id)\000d\000a    )"; expected "identifier"; SQL statement:
+
+    create table seat (
+        id bigint not null,
+        description varchar(255),
+        num integer not null,
+        price numeric(38,2),
+        row char(1) not null,
+        primary key (id)
+    ) [42001-252]
+2026-12-18 13:51:07.194594+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "SEAT" not found (this database is empty); SQL statement:
+insert into seat (description,num,price,row,id) values (?,?,?,?,?) [42104-252]
+2026-12-18 13:52:38.341065+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create global temporary table HTE_seat(num integer, price numeric(38,2), rn_ integer not null, [*]row char(1), id bigint, description varchar(255), primary key (rn_)) transactional"; expected "identifier"; SQL statement:
+create global temporary table HTE_seat(num integer, price numeric(38,2), rn_ integer not null, row char(1), id bigint, description varchar(255), primary key (rn_)) transactional [42001-252]
+2026-12-18 13:52:38.355066+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "\000d\000a    create table seat (\000d\000a        id bigint not null,\000d\000a        description varchar(255),\000d\000a        num integer not null,\000d\000a        price numeric(38,2),\000d\000a        [*]row char(1),\000d\000a        primary key (id)\000d\000a    )"; expected "identifier"; SQL statement:
+
+    create table seat (
+        id bigint not null,
+        description varchar(255),
+        num integer not null,
+        price numeric(38,2),
+        row char(1),
+        primary key (id)
+    ) [42001-252]
+2026-12-18 13:52:40.384788+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create global temporary table HTE_seat(num integer, price numeric(38,2), rn_ integer not null, [*]row char(1), id bigint, description varchar(255), primary key (rn_)) transactional"; expected "identifier"; SQL statement:
+create global temporary table HTE_seat(num integer, price numeric(38,2), rn_ integer not null, row char(1), id bigint, description varchar(255), primary key (rn_)) transactional [42001-252]
+2026-12-18 13:52:40.395222+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "\000d\000a    create table seat (\000d\000a        id bigint not null,\000d\000a        description varchar(255),\000d\000a        num integer not null,\000d\000a        price numeric(38,2),\000d\000a        [*]row char(1),\000d\000a        primary key (id)\000d\000a    )"; expected "identifier"; SQL statement:
+
+    create table seat (
+        id bigint not null,
+        description varchar(255),
+        num integer not null,
+        price numeric(38,2),
+        row char(1),
+        primary key (id)
+    ) [42001-252]
+2026-12-18 13:52:44.938125+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "SEAT" not found (this database is empty); SQL statement:
+insert into seat (description,num,price,row,id) values (?,?,?,?,?) [42104-252]
