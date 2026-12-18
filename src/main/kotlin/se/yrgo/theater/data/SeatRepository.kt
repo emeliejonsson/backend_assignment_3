@@ -6,4 +6,5 @@ import se.yrgo.theater.domain.Seat
 
 @Repository
 interface SeatRepository : JpaRepository<Seat, Long> {
+    fun findByRow(row: Char): List<Seat>
 }

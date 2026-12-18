@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Seats in row</title>
+</head>
+<body>
+<h1>Seats in row <span th:text="${row}"></span></h1>
+
+<p th:each="seat : ${seats}" th:text="|${seat.row}-${seat.num}, ${seat.price} (${seat.description})|"></p>
+</body>
+</html>

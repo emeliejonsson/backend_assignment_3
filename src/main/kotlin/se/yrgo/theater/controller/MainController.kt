@@ -5,6 +5,7 @@ import org.springframework.stereotype.Controller
 import org.springframework.ui.Model
 import org.springframework.web.bind.annotation.GetMapping
 import org.springframework.web.bind.annotation.ModelAttribute
+import org.springframework.web.bind.annotation.PathVariable
 import org.springframework.web.bind.annotation.PostMapping
 import se.yrgo.theater.domain.Seat
 import se.yrgo.theater.dto.CheckAvailabilityBackingBean
@@ -40,5 +41,12 @@ class MainController(
     fun createInitialData(model: Model): String {
         seatRepository.saveAll(theaterService.seats)
         return homePage(model)
+    }
+
+    @GetMapping("/row/{row}")
+    fun showRow(@PathVariable("row") row: Char, model: Model): String {
+        model.addAttribute("row", row)
+        model.addAttribute("seats", seatRepository.findByRow(row))
+        return "seatRow"
     }
 }
